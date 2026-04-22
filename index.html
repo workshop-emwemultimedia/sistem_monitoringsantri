@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <!-- Pengaturan viewport agar pas di layar HP seperti aplikasi asli -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Sistem Monitoring TPQ</title>
+    
+    <!-- MENCEGAH MESIN PENCARI MENGINDEKS HALAMAN INI -->
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="googlebot" content="noindex, nofollow">
+
+    <!-- Ikon Favicon (Opsional) -->
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/3301/3301555.png">
+
+    <style>
+        /* Menghapus margin bawaan browser dan membuat tampilan penuh */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            height: 100dvh; /* Dynamic Viewport Height untuk HP */
+            overflow: hidden; /* Mencegah scroll ganda di luar iframe */
+            background-color: #f3f4f6; /* Warna senada dengan background aplikasi */
+        }
+        
+        /* Iframe yang menutupi seluruh layar */
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 
+      PENTING: 
+      Ganti URL di dalam atribut 'src' di bawah ini dengan tautan /exec 
+      dari Google Apps Script Anda (hasil dari New Deployment).
+    -->
+    <iframe 
+        src="https://script.google.com/macros/s/AKfycbw04MmHHLU7m9kCH4M7Ts8duauKOR85f9hGHZ8CJ80fum2dJL3GMwg3BEVEJfVJ2Kt1/exec" 
+        title="Sistem Monitoring TPQ" 
+        allowfullscreen>
+    </iframe>
+
+</body>
+</html>
